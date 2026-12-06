@@ -16,6 +16,13 @@ Made from the app repository's `build/store/final/` (gitignored there):
   `ffmpeg -i <in> -an -vf "scale=1600:-2:flags=lanczos,fps=30" -c:v libx264 -preset slower -crf 23 -profile:v high -pix_fmt yuv420p -movflags +faststart <out>`
 - `assets/video/poster-<lang>.jpg`: its frame at 27.2 s ("One remote. All your devices."), 1600 wide. `assets/og-<lang>.jpg`: the same frame at 1200×630, for link previews.
 - `assets/shots/*.webp`: store screenshots at 600 wide (`cwebp -q 80 -resize 600 0`). `<brand>-<lang>-*` from `screenshots/cpp/<brand>/<lang>/`, `en-*` from `screenshots/redo/iphone/`, `tr-*` from `screenshots/tr/iphone/`. None of the shots with price words (`*-no-ads`, `mac-too`, `05-mac`) are used.
+- 2026-12-06: the Mac app's toolbar switcher became three symbols (app repository PR #201), so everything here that
+  draws the Mac window was made again with the symbol toolbar: the video, its posters and the `og-*` images (from the
+  re-rendered social cut, same commands as above; the og image is the 27.2 s frame scaled to 1200 wide and cropped to
+  630 high from the middle), and the four "together" shots (`en-01-together`, `roku-`, `firetv-` and
+  `vestel-en-04-together`), rendered by the app repository's
+  `build/store/video-project/mac-symbols/landing/together-symbols.mjs` (their usual composers, only the window's
+  toolbar swapped) and converted as above. The custom product pages' own screenshots on the App Store were not changed.
 - Icons from the app's `AppIcon.appiconset`: `icon-128.png` and `favicon-64.png` from `mac-1024.png` (rounded), `apple-touch-icon.png` and `icon-512.png` from `AppIcon.png`.
 
 ## Checking it locally
