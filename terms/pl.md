@@ -63,8 +63,6 @@ Za pośrednictwem niniejszej Aplikacji Użytkownicy mogą uzyskać dostęp do za
 
 Warunki mające zastosowanie do wszelkich zasobów udostępnianych przez osoby trzecie, w tym warunki dotyczące ewentualnego udzielenia praw do treści, wynikają z warunków określonych przez każdą z tych osób trzecich lub, w ich braku, z obowiązujących przepisów prawa.
 
-W szczególności w niniejszej Aplikacji Użytkownicy mogą widzieć reklamy dostarczane przez osoby trzecie. Właściciel nie kontroluje ani nie moderuje reklam wyświetlanych za pośrednictwem niniejszej Aplikacji. Jeżeli Użytkownicy klikną którąkolwiek z takich reklam, będą wchodzić w interakcję z osobą trzecią odpowiedzialną za tę reklamę.
-
 Właściciel nie ponosi odpowiedzialności za jakiekolwiek kwestie wynikające z takiej interakcji z osobami trzecimi, takie jak wszelkie skutki odwiedzania stron internetowych osób trzecich lub korzystania z treści osób trzecich.
 
 ### Dopuszczalne korzystanie

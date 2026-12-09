@@ -63,8 +63,6 @@ Por meio deste Aplicativo, os Usuários podem ter acesso a recursos externos for
 
 As condições aplicáveis a quaisquer recursos fornecidos por terceiros, incluindo as aplicáveis a eventual concessão de direitos sobre conteúdo, decorrem dos termos e condições de cada um desses terceiros ou, na ausência destes, da legislação aplicável.
 
-Em particular, neste Aplicativo os Usuários podem ver anúncios fornecidos por terceiros. O Proprietário não controla nem modera os anúncios exibidos por meio deste Aplicativo. Se os Usuários clicarem em algum desses anúncios, estarão interagindo com o terceiro responsável por esse anúncio.
-
 O Proprietário não é responsável por quaisquer questões decorrentes dessa interação com terceiros, como qualquer consequência da visita a sites de terceiros ou do uso de conteúdo de terceiros.
 
 ### Uso aceitável

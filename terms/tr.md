@@ -63,8 +63,6 @@ Kullanıcılar bu Uygulama aracılığıyla üçüncü taraflarca sağlanan hari
 
 Üçüncü taraflarca sağlanan kaynaklara uygulanacak koşullar, içerik üzerinde hak verilmesine ilişkin olası koşullar da dahil olmak üzere, söz konusu üçüncü tarafların her birinin şartlar ve koşullarından veya bunların bulunmaması hâlinde yürürlükteki mevzuattan doğar.
 
-Özellikle Kullanıcılar bu Uygulama'da üçüncü taraflarca sağlanan reklamlar görebilir. İşletmeci, bu Uygulama aracılığıyla gösterilen reklamları kontrol etmez veya denetlemez. Kullanıcılar bu tür bir reklama tıklarsa, söz konusu reklamdan sorumlu olan üçüncü tarafla etkileşimde bulunmuş olurlar.
-
 İşletmeci, üçüncü taraf web sitelerinin ziyaret edilmesinden veya üçüncü taraf içeriğinin kullanılmasından doğan her türlü sonuç gibi, üçüncü taraflarla bu tür etkileşimlerden kaynaklanan hiçbir husustan sorumlu değildir.
 
 ### Kabul edilebilir kullanım

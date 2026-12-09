@@ -63,8 +63,6 @@ A través de esta Aplicación, los Usuarios pueden tener acceso a recursos exter
 
 Las condiciones aplicables a los recursos proporcionados por terceros, incluidas las aplicables a cualquier posible concesión de derechos sobre contenido, se derivan de los términos y condiciones de cada uno de dichos terceros o, en su defecto, de la legislación aplicable.
 
-En particular, en esta Aplicación los Usuarios pueden ver anuncios proporcionados por terceros. El Titular no controla ni modera los anuncios que se muestran a través de esta Aplicación. Si los Usuarios hacen clic en alguno de dichos anuncios, estarán interactuando con el tercero responsable de dicho anuncio.
-
 El Titular no es responsable de ninguna cuestión derivada de dicha interacción con terceros, como cualquier consecuencia derivada de visitar sitios web de terceros o de utilizar contenido de terceros.
 
 ### Uso aceptable

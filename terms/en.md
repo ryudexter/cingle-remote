@@ -63,8 +63,6 @@ Through this Application Users may have access to external resources provided by
 
 Conditions applicable to any resources provided by third parties, including those applicable to any possible grant of rights in content, result from each such third parties’ terms and conditions or, in the absence of those, applicable statutory law.
 
-In particular, on this Application Users may see advertisements provided by third parties. The Owner does not control or moderate the advertisements displayed via this Application. If Users click on any such advertisement, they will be interacting with any third party responsible for that advertisement.
-
 The Owner is not responsible for any matters resulting from such interaction with third parties, such as anything resulting from visiting third-party websites or using third-party content.
 
 ### Acceptable use

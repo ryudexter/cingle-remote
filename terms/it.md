@@ -63,8 +63,6 @@ Tramite questa Applicazione gli Utenti potrebbero avere accesso a risorse estern
 
 Le condizioni applicabili alle risorse fornite da terzi, incluse quelle applicabili a eventuali concessioni di diritti su contenuti, sono stabilite dai termini e dalle condizioni di ciascuno di tali terzi o, in loro assenza, dalla legge applicabile.
 
-In particolare, in questa Applicazione gli Utenti potrebbero visualizzare annunci pubblicitari forniti da terzi. Il Titolare non controlla né modera gli annunci pubblicitari visualizzati tramite questa Applicazione. Se gli Utenti fanno clic su uno di tali annunci, interagiranno con il terzo responsabile di tale annuncio.
-
 Il Titolare non è responsabile di alcuna questione derivante da tale interazione con terzi, come qualsiasi conseguenza della visita di siti web di terzi o dell’utilizzo di contenuti di terzi.
 
 ### Uso consentito

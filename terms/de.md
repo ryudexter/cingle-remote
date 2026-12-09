@@ -63,8 +63,6 @@ Geltende gesetzliche Schranken oder Ausnahmen des Urheberrechts bleiben unberüh
 
 Die Bedingungen für von Dritten bereitgestellte Ressourcen, einschließlich der Bedingungen für eine etwaige Einräumung von Rechten an Inhalten, ergeben sich aus den Geschäftsbedingungen des jeweiligen Dritten oder, falls solche nicht vorhanden sind, aus den anwendbaren gesetzlichen Vorschriften.
 
-Insbesondere können den Nutzern in dieser Anwendung Werbeanzeigen von Dritten angezeigt werden. Der Anbieter kontrolliert oder moderiert die über diese Anwendung angezeigten Werbeanzeigen nicht. Wenn die Nutzer auf eine solche Werbeanzeige klicken, interagieren sie mit dem für diese Werbeanzeige verantwortlichen Dritten.
-
 Der Anbieter ist nicht verantwortlich für Angelegenheiten, die sich aus einer solchen Interaktion mit Dritten ergeben, wie etwa für Folgen des Besuchs von Websites Dritter oder der Nutzung von Inhalten Dritter.
 
 ### Zulässige Nutzung
