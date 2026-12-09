@@ -63,8 +63,6 @@ Par l’intermédiaire de cette Application, les Utilisateurs peuvent avoir acc�
 
 Les conditions applicables aux ressources fournies par des tiers, y compris celles applicables à toute éventuelle concession de droits sur des contenus, résultent des conditions générales de chacun de ces tiers ou, à défaut, du droit applicable.
 
-En particulier, les Utilisateurs peuvent voir dans cette Application des publicités fournies par des tiers. Le Propriétaire ne contrôle ni ne modère les publicités affichées par l’intermédiaire de cette Application. Si les Utilisateurs cliquent sur l’une de ces publicités, ils interagiront avec le tiers responsable de cette publicité.
-
 Le Propriétaire n’est responsable d’aucune conséquence de telles interactions avec des tiers, telle que tout ce qui résulte de la visite de sites web de tiers ou de l’utilisation de contenus de tiers.
 
 ### Utilisation acceptable

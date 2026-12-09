@@ -63,8 +63,6 @@ Via deze Applicatie kunnen Gebruikers toegang hebben tot externe bronnen die doo
 
 De voorwaarden die van toepassing zijn op door derden aangeboden bronnen, met inbegrip van die welke van toepassing zijn op een eventuele verlening van rechten op inhoud, vloeien voort uit de algemene voorwaarden van elk van deze derden of, bij gebreke daarvan, uit het toepasselijke wettelijke recht.
 
-Met name kunnen Gebruikers in deze Applicatie advertenties zien die door derden worden aangeboden. De Eigenaar controleert noch modereert de advertenties die via deze Applicatie worden weergegeven. Indien Gebruikers op een dergelijke advertentie klikken, treden zij in interactie met de derde die verantwoordelijk is voor die advertentie.
-
 De Eigenaar is niet verantwoordelijk voor aangelegenheden die voortvloeien uit een dergelijke interactie met derden, zoals alles wat voortvloeit uit het bezoeken van websites van derden of het gebruik van inhoud van derden.
 
 ### Aanvaardbaar gebruik

@@ -63,8 +63,6 @@ Via denna Applikation kan Användarna få tillgång till externa resurser som ti
 
 De villkor som gäller för resurser som tillhandahålls av tredje part, inklusive villkor för eventuell upplåtelse av rättigheter till innehåll, följer av respektive tredje parts allmänna villkor eller, om sådana saknas, av tillämplig lag.
 
-I synnerhet kan Användarna i denna Applikation se annonser som tillhandahålls av tredje part. Ägaren kontrollerar eller modererar inte de annonser som visas via denna Applikation. Om Användarna klickar på en sådan annons interagerar de med den tredje part som ansvarar för annonsen.
-
 Ägaren ansvarar inte för några förhållanden som följer av sådan interaktion med tredje part, såsom något som följer av besök på tredje parts webbplatser eller användning av tredje parts innehåll.
 
 ### Tillåten användning
