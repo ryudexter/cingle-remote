@@ -207,8 +207,8 @@ BRANDS = [
             PAD,
         ],
         "pairing": ["No code is needed.",
-                    "If presses do nothing, turn on Settings › System › Advanced system settings › Control by mobile "
-                    "apps on the Roku."],
+                    "If presses do nothing, set Settings › System › Advanced system settings › Control by mobile "
+                    "apps to Enabled on the Roku."],
         "watch": "Pair the Roku on your iPhone and your Apple Watch is ready, with no code to type: swipe and tap to "
                  "move around, and turn the Digital Crown for volume. A Roku takes presses straight from the Watch, "
                  "so your iPhone can stay in another room.",

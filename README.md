@@ -37,7 +37,7 @@ Email **[zcengel@yahoo.com](mailto:zcengel@yahoo.com)**, or in the app tap Setti
 - **LG NetCast (2012 and 2013):** type the 6-digit key the TV shows.
 - **Google TV and Android TV, including players such as Chromecast with Google TV and NVIDIA Shield:** type the 6-character code the TV shows.
 - **Apple TV HD and Apple TV 4K:** type the 4-digit PIN the Apple TV shows. The volume keys work when your Apple TV controls the TV's or receiver's volume; there's no mute key.
-- **Roku:** no code is needed. If presses do nothing, turn on Settings › System › Advanced system settings › Control by mobile apps on the Roku.
+- **Roku:** no code is needed. If presses do nothing, set Settings › System › Advanced system settings › Control by mobile apps to Enabled on the Roku.
 - **Fire TV sticks, Cube and TVs:** type the 4-digit PIN the Fire TV shows. Cingle can't change the volume on a Fire TV; use its own remote for that. Older Fire TV sticks (Fire OS 7 and earlier) may not answer.
 - **Philips (Titan OS, Saphi, and older sets from about 2011):** type the 4-digit PIN if the TV shows one; sets that don't ask for one connect without a code. Most older sets need to be added by IP address. Philips TVs that run Google TV or Android TV connect as a Google TV instead, with a 6-character code.
 - **Panasonic Viera:** models from 2019 on show a 4-digit PIN to type; older ones connect without a code. If nothing happens, turn on Menu › Network › TV Remote App Settings › TV Remote on the TV.
