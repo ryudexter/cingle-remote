@@ -96,6 +96,7 @@ COMPAT = {
         "LG webOS TVs, and LG NetCast TVs from 2012 and 2013",
         "Samsung smart TVs from 2016 on, and many from 2010 to 2015",
         "Roku TVs and players",
+        "Vizio TVs from about 2016 on, and onn. TVs with Vizio OS",
         "Google TV and Android TV, including Chromecast with Google TV, Google TV Streamer, NVIDIA Shield and "
         "Xiaomi TV Box",
         "Apple TV HD and Apple TV 4K with tvOS 15 or later",
@@ -107,11 +108,13 @@ COMPAT = {
         "TCL and Thomson TVs on TCL's own system, from about 2014 to 2019",
         "TVs on Vestel's own smart system, sold as Vestel, Regal, Toshiba, Hitachi, JVC, Sharp, Telefunken, Finlux, "
         "Medion, Bush, Alba, ProCaster and Celcus",
+        "Loewe TVs up to the bild 9",
     ],
     "tr": [
         "LG webOS TV'ler ve 2012–2013 LG NetCast TV'ler",
         "2016 ve sonrası Samsung akıllı TV'ler ve 2010–2015 arasının birçok modeli",
         "Roku TV'ler ve oynatıcılar",
+        "Yaklaşık 2016 ve sonrası Vizio TV'ler ile Vizio OS kullanan onn. TV'ler",
         "Google TV ve Android TV; Chromecast with Google TV, Google TV Streamer, NVIDIA Shield ve Xiaomi TV Box dahil",
         "tvOS 15 veya üstü yüklü Apple TV HD ve Apple TV 4K",
         "Amazon Fire TV Stick, Cube ve Fire TV'ler; ses düzeyi kendi kumandalarıyla ayarlanır",
@@ -122,6 +125,7 @@ COMPAT = {
         "TCL'nin kendi sistemini kullanan, yaklaşık 2014–2019 arası TCL ve Thomson TV'ler",
         "Vestel'in kendi akıllı sistemini kullanan TV'ler: Vestel, Regal, Toshiba, Hitachi, JVC, Sharp, Telefunken, "
         "Finlux, Medion, Bush, Alba, ProCaster ve Celcus",
+        "bild 9'a kadar Loewe TV'ler",
     ],
 }
 
@@ -131,6 +135,7 @@ COMPAT_AFTER = {
         "Nokia, Motorola, Thomson, Grundig, Beko, onn., RCA and Pioneer TVs that run Google TV, Android TV, Fire TV "
         "or Roku.",
         "Hisense's VIDAA TVs, and Beko and Grundig TVs on their own systems, aren't supported.",
+        "Vizio and Loewe TVs need Cingle Remote 1.0.29 or later.",
         "Your TV needs to be on the same Wi-Fi as your iPhone, iPad or Mac.",
     ],
     "tr": [
@@ -138,6 +143,7 @@ COMPAT_AFTER = {
         "Xiaomi, Arçelik, Beko, Grundig ve pek çok markanın TV'si de buna dahildir.",
         "Hisense'in VIDAA sistemli TV'leri ile kendi sistemini kullanan Arçelik, Beko ve Grundig TV'ler "
         "desteklenmiyor.",
+        "Vizio ve Loewe TV'ler için Cingle Remote 1.0.29 veya üstü gerekir.",
         "TV'nizin, iPhone'unuz, iPad'iniz veya Mac'inizle aynı Wi-Fi ağında olması gerekir.",
     ],
 }
@@ -575,7 +581,7 @@ def brand_cards(up, lang="en", current=None):
         cards.append(f'<a class="card" href="{up}{b["slug"]}/"><b>{b["name"]}</b><span>{b["card"]}</span></a>')
     if current is None:
         cards.append('<a class="card card-all" href="#compatibility"><b>Every TV</b>'
-                     '<span>Apple TV, Hisense, Xiaomi and more</span></a>')
+                     '<span>Apple TV, Vizio, Loewe and more</span></a>')
     return '<div class="cards">' + "".join(cards) + "</div>"
 
 
@@ -614,8 +620,8 @@ def home_en():
     <p class="muted section-lead">Cingle finds your TV on your Wi-Fi by itself, or you can add it by its IP address.
       Pick yours to see what works and how to connect.</p>
     {brand_cards(up)}
-    <p class="muted also">Also Apple TV HD and Apple TV 4K, and TVs from Hisense, Xiaomi, Toshiba, Insignia, onn. and
-      many more that run Google TV, Android TV, Fire TV or Roku. <a href="#compatibility">See the full list</a>.</p>
+    <p class="muted also">Also Vizio and Loewe TVs, Apple TV HD and Apple TV 4K, and TVs from Hisense, Xiaomi,
+      Toshiba, Insignia, onn. and many more that run Google TV, Android TV, Fire TV or Roku. <a href="#compatibility">See the full list</a>.</p>
   </div>
 </section>
 
@@ -687,7 +693,7 @@ def home_tr():
     cards = "".join(f'<a class="card" href="{up}{b["slug"]}/" hreflang="en"><b>{b["name"]}</b>'
                     f'<span>{TR_CARD[b["key"]]}</span></a>' for b in BRANDS if b["key"] != "vestel")
     cards += ('<a class="card card-all" href="#compatibility"><b>Tüm TV\'ler</b>'
-              '<span>Apple TV, Hisense, Xiaomi ve dahası</span></a>')
+              '<span>Apple TV, Vizio, Loewe ve dahası</span></a>')
     html += f"""
 <main>
 <section class="hero">
@@ -707,8 +713,8 @@ def home_tr():
     <p class="muted section-lead">Cingle, TV'nizi Wi-Fi ağınızda kendisi bulur; isterseniz IP adresiyle de
       ekleyebilirsiniz.</p>
     <div class="cards">{vestel_card}{cards}</div>
-    <p class="muted also">Diğer markaların sayfaları İngilizce. Apple TV HD ve Apple TV 4K ile Google TV, Android TV,
-      Fire TV veya Roku kullanan Hisense, Xiaomi, Toshiba ve pek çok markanın TV'si de desteklenir.
+    <p class="muted also">Diğer markaların sayfaları İngilizce. Vizio ve Loewe TV'ler, Apple TV HD ve Apple TV 4K ile
+      Google TV, Android TV, Fire TV veya Roku kullanan Hisense, Xiaomi, Toshiba ve pek çok markanın TV'si de desteklenir.
       <a href="#compatibility">Tam listeye bakın</a>.</p>
   </div>
 </section>
@@ -845,8 +851,8 @@ def brand_page_en(b):
   <div class="wrap">
     <h2>{UI['en']['other_tvs']}</h2>
     {brand_cards(up, current=b['key'])}
-    <p class="muted also"><a href="{up}#compatibility">{UI['en']['full_list']}</a>, including Apple TV and the TVs
-      that run Google TV, Android TV, Fire TV or Roku.</p>
+    <p class="muted also"><a href="{up}#compatibility">{UI['en']['full_list']}</a>, including Vizio, Loewe, Apple TV
+      and the TVs that run Google TV, Android TV, Fire TV or Roku.</p>
   </div>
 </section>
 """
