@@ -100,7 +100,7 @@ COMPAT = {
         "Google TV and Android TV, including Chromecast with Google TV, Google TV Streamer, NVIDIA Shield and "
         "Xiaomi TV Box",
         "Apple TV HD and Apple TV 4K with tvOS 15 or later",
-        "Amazon Fire TV sticks, Cube and TVs; the volume stays with their own remote",
+        "Amazon Fire TV sticks, Cube and TVs; volume on models that support it",
         "Philips TVs with Titan OS or Saphi, and older ones from about 2011",
         "Panasonic Viera TVs from about 2012 to 2024",
         "Sony Bravia TVs from about 2013 on",
@@ -108,6 +108,7 @@ COMPAT = {
         "TCL and Thomson TVs on TCL's own system, from about 2014 to 2019",
         "TVs on Vestel's own smart system, sold as Vestel, Regal, Toshiba, Hitachi, JVC, Sharp, Telefunken, Finlux, "
         "Medion, Bush, Alba, ProCaster and Celcus",
+        "Beko and Grundig TVs on Arçelik's own system, from about 2013 to 2017",
         "Loewe TVs up to the bild 9",
     ],
     "tr": [
@@ -117,7 +118,7 @@ COMPAT = {
         "Yaklaşık 2016 ve sonrası Vizio TV'ler ile Vizio OS kullanan onn. TV'ler",
         "Google TV ve Android TV; Chromecast with Google TV, Google TV Streamer, NVIDIA Shield ve Xiaomi TV Box dahil",
         "tvOS 15 veya üstü yüklü Apple TV HD ve Apple TV 4K",
-        "Amazon Fire TV Stick, Cube ve Fire TV'ler; ses düzeyi kendi kumandalarıyla ayarlanır",
+        "Amazon Fire TV Stick, Cube ve Fire TV'ler; bazı modellerde ses düzeyi de",
         "Titan OS veya Saphi sistemli Philips TV'ler ve yaklaşık 2011 sonrası eski modeller",
         "Yaklaşık 2012–2024 arası Panasonic Viera TV'ler",
         "Yaklaşık 2013 ve sonrası Sony Bravia TV'ler",
@@ -125,6 +126,7 @@ COMPAT = {
         "TCL'nin kendi sistemini kullanan, yaklaşık 2014–2019 arası TCL ve Thomson TV'ler",
         "Vestel'in kendi akıllı sistemini kullanan TV'ler: Vestel, Regal, Toshiba, Hitachi, JVC, Sharp, Telefunken, "
         "Finlux, Medion, Bush, Alba, ProCaster ve Celcus",
+        "Arçelik'in kendi sistemini kullanan, yaklaşık 2013–2017 arası Arçelik, Beko ve Grundig TV'ler",
         "bild 9'a kadar Loewe TV'ler",
     ],
 }
@@ -134,16 +136,17 @@ COMPAT_AFTER = {
         "That includes Sony, Philips, Panasonic, Sharp, Toshiba, Insignia, TCL, Hisense, Xiaomi, Skyworth, Haier, "
         "Nokia, Motorola, Thomson, Grundig, Beko, onn., RCA and Pioneer TVs that run Google TV, Android TV, Fire TV "
         "or Roku.",
-        "Hisense's VIDAA TVs, and Beko and Grundig TVs on their own systems, aren't supported.",
-        "Vizio and Loewe TVs need Cingle Remote 1.0.29 or later.",
+        "Hisense's VIDAA TVs aren't supported.",
+        "Beko and Grundig TVs on Arçelik's own system need Cingle Remote 1.0.22 or later, and Vizio and Loewe TVs need "
+        "1.0.29 or later.",
         "Your TV needs to be on the same Wi-Fi as your iPhone, iPad or Mac.",
     ],
     "tr": [
         "Google TV, Android TV, Fire TV veya Roku kullanan Sony, Philips, Panasonic, Sharp, Toshiba, TCL, Hisense, "
         "Xiaomi, Arçelik, Beko, Grundig ve pek çok markanın TV'si de buna dahildir.",
-        "Hisense'in VIDAA sistemli TV'leri ile kendi sistemini kullanan Arçelik, Beko ve Grundig TV'ler "
-        "desteklenmiyor.",
-        "Vizio ve Loewe TV'ler için Cingle Remote 1.0.29 veya üstü gerekir.",
+        "Hisense'in VIDAA sistemli TV'leri desteklenmiyor.",
+        "Arçelik'in kendi sistemini kullanan Arçelik, Beko ve Grundig TV'ler için Cingle Remote 1.0.22, Vizio ve Loewe "
+        "TV'ler için 1.0.29 veya üstü gerekir.",
         "TV'nizin, iPhone'unuz, iPad'iniz veya Mac'inizle aynı Wi-Fi ağında olması gerekir.",
     ],
 }
@@ -242,8 +245,9 @@ BRANDS = [
         "h1": ("Use your iPhone", "as a Fire TV remote"),
         "lead": "Cingle Remote controls Amazon Fire TV sticks, Cube and Fire TV smart TVs over your home Wi-Fi. Your "
                 "iPad, Apple Watch and Mac can work the same Fire TV.",
-        "features": [TYPE, APPS, "Play/pause and 10-second skips", PAD],
-        "note": "Cingle can't change the volume on a Fire TV: use its own remote for that. Older Fire TV sticks "
+        "features": [TYPE, APPS, "Play/pause and 10-second skips, and volume and mute on models that support them",
+                     PAD],
+        "note": "On a Fire TV that doesn't take volume from an app, use its own remote for that. Older Fire TV sticks "
                 "(Fire OS 7 and earlier) may not answer.",
         "pairing": ["Type the 4-digit PIN the Fire TV shows."],
         "watch": WATCH_VIA_IPHONE,
@@ -387,8 +391,9 @@ TR_VESTEL = {
     "pairing_after": [
         "Google TV veya Android TV kullanan modeller Google TV olarak bağlanır: TV'nin gösterdiği 6 karakterlik kodu "
         "girersiniz.",
-        "Kendi sistemini kullanan Arçelik, Beko ve Grundig TV'ler desteklenmiyor; Google TV veya Android TV kullanan "
-        "modelleri Google TV olarak bağlanır.",
+        "Arçelik'in kendi sistemini kullanan, yaklaşık 2013–2017 arası Arçelik, Beko ve Grundig TV'ler de desteklenir "
+        "(Cingle Remote 1.0.22 veya üstü) ve kod gerekmez. Google TV veya Android TV kullanan modelleri Google TV "
+        "olarak bağlanır.",
     ],
     "devices_h": "Apple Watch ve Mac'te",
     "watch": "TV'yi iPhone'unuzda eşleştirin, Apple Watch'unuz da hazır olsun; kod girmeniz gerekmez. Gezinmek için "
@@ -652,7 +657,8 @@ def home_en():
         <h3>Mac</h3>
         <p>The arrow keys move around, Return selects, Space plays or pauses, Delete goes back and number keys send
           numbers. The Remote menu has volume, channels, typing and the rest, with keyboard shortcuts.</p>
-        <p class="muted">On LG webOS TVs, your mouse or trackpad moves the TV's pointer. For macOS 15 or later.</p>
+        <p class="muted">On LG webOS TVs, your mouse or trackpad moves the TV's pointer. The Mac app comes with
+          Premium+. For macOS 15 or later.</p>
       </div>
     </div>
     {shots(["en-02-remote", "en-07-type", "en-06-pointer", "en-03-apps", "en-08-tvs"], up)}
@@ -669,7 +675,7 @@ def home_en():
     <div>
       <h2>Premium+</h2>
       <p>Without Premium+, Cingle keeps one TV, with every basic remote function. Premium+ adds several saved TVs, the
-        Apple Watch app after its first two weeks, Bigger Remote on Mac, Gyro Pointer, Siri, the remote widget and the
+        Apple Watch app after its first two weeks, the Mac app, Gyro Pointer, Siri, the remote widget and the
         TV Button. It works on all your devices with the same Apple Account, and with Family Sharing.</p>
     </div>
   </div>
@@ -748,8 +754,8 @@ def home_tr():
         <p>Ok tuşlarıyla gezinin, Return ile seçin, Boşluk ile oynatın veya duraklatın, Delete ile geri gidin,
           rakamlarla numara girin; "Kumanda" menüsünde ses, kanallar, yazma ve diğerleri klavye kısayollarıyla yer
           alır.</p>
-        <p class="muted">LG webOS TV'lerde fareniz veya izleme dörtgeniz imleci hareket ettirir. macOS 15 veya
-          üstüyle çalışır.</p>
+        <p class="muted">LG webOS TV'lerde fareniz veya izleme dörtgeniz imleci hareket ettirir. Mac uygulaması
+          Premium+ ile gelir. macOS 15 veya üstüyle çalışır.</p>
       </div>
     </div>
     {shots(["tr-03-press-here", "tr-04-remote", "tr-09-type", "tr-06-watch", "tr-10-tvs"], up)}
@@ -766,7 +772,7 @@ def home_tr():
     <div>
       <h2>Premium+</h2>
       <p>Premium+ olmadan Cingle, tüm temel kumanda işlevleriyle bir TV'yi kaydeder. Premium+ birden fazla TV, ilk iki
-        haftasından sonra Apple Watch uygulaması, Mac'te daha büyük kumanda, Jiroskopik İmleç, Siri, widget ve TV Tuşu
+        haftasından sonra Apple Watch uygulaması, Mac uygulaması, Jiroskopik İmleç, Siri, widget ve TV Tuşu
         ekler. Aynı Apple Hesabı ile tüm cihazlarınızda ve Aile Paylaşımı ile çalışır.</p>
     </div>
   </div>
