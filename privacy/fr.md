@@ -1,6 +1,6 @@
 # Politique de confidentialité de Cingle Remote
 
-Dernière mise à jour : 28 novembre 2026
+Dernière mise à jour : 30 décembre 2026
 
 Cette Application traite très peu de Données personnelles et en conserve la quasi-totalité sur les propres appareils de l’Utilisateur. Elle n’affiche aucune publicité, n’utilise aucun service d’analyse ni de suivi et n’envoie aucune Donnée à des serveurs exploités par le Propriétaire.
 
@@ -8,7 +8,8 @@ Cette Application traite très peu de Données personnelles et en conserve la qu
 
 ### Données personnelles traitées aux fins suivantes
 
-* **Commande des téléviseurs :** les noms, modèles et adresses réseau des téléviseurs présents sur le réseau Wi-Fi de l’Utilisateur, ainsi que les clés nécessaires au jumelage avec ceux-ci. Conservés sur l’iPhone ou l’iPad de l’Utilisateur, et sur l’Apple Watch de l’Utilisateur.
+* **Commande des téléviseurs :** les noms, modèles et adresses réseau des téléviseurs présents sur le réseau Wi-Fi de l’Utilisateur, ainsi que les clés nécessaires au jumelage avec ceux-ci. Conservés sur l’iPhone, l’iPad et le Mac de l’Utilisateur, sur l’Apple Watch de l’Utilisateur, dans le propre trousseau iCloud de l’Utilisateur lorsqu’il est activé, et dans les propres sauvegardes des appareils de l’Utilisateur.
+* **Recherche vocale :** ce que dit l’Utilisateur lorsqu’il utilise la recherche vocale sur un iPhone ou un iPad. Ses paroles sont converties en texte sur l’appareil. Le son n’est ni conservé ni envoyé où que ce soit.
 * **Achats :** gérés par Apple. Cette Application reçoit d’Apple des informations indiquant quels Produits l’Utilisateur a achetés et quand cette Application a été téléchargée pour la première fois.
 * **Assistance :** les e-mails que les Utilisateurs choisissent d’envoyer au Propriétaire.
 
@@ -34,14 +35,15 @@ Parmi les types de Données personnelles que traite cette Application figurent 
 
 * **Informations sur les téléviseurs :** le nom, le modèle, la marque et l’adresse IP de chaque téléviseur détecté sur le réseau local de l’Utilisateur ou ajouté par l’Utilisateur, son adresse MAC lorsque le téléviseur la communique, ainsi que les clés de jumelage, jetons et certificats échangés avec le téléviseur.
 * **Informations d’achat :** les Produits que l’Utilisateur a achetés, le fait qu’un abonnement soit actif ou non et sa date de fin, ainsi que la date du premier téléchargement de cette Application, ces informations étant toutes fournies par Apple.
+* **Voix :** le son provenant du micro pendant que la recherche vocale écoute, et le texte qui en est tiré.
 * **Réglages :** les choix de l’Utilisateur dans cette Application, tels que le retour haptique, la langue et les boutons d’apps affichés sur la télécommande.
 * **Informations d’assistance :** le contenu de tout e-mail que l’Utilisateur envoie au Propriétaire, l’adresse e-mail de l’Utilisateur et les informations techniques qui y sont ajoutées, comme décrit ci-dessous.
 
-Les appuis sur les touches et le texte saisi avec le clavier de cette Application sont envoyés uniquement au téléviseur de l’Utilisateur. Les derniers textes envoyés depuis un appareil sont également conservés sur cet appareil, afin de pouvoir être renvoyés, jusqu’à ce que l’Utilisateur les supprime ; ils ne sont envoyés nulle part ailleurs.
+Les appuis sur les touches et le texte saisi avec le clavier de cette Application sont envoyés uniquement au téléviseur de l’Utilisateur. Les derniers textes envoyés depuis un appareil, y compris les recherches faites avec la recherche vocale, sont également conservés sur cet appareil, afin de pouvoir être renvoyés, jusqu’à ce que l’Utilisateur les supprime ; ils ne sont envoyés nulle part ailleurs.
 
 Les Données personnelles sont fournies par l’Utilisateur, par exemple lorsqu’il écrit au Propriétaire, ou sont créées lors de l’utilisation de cette Application, par exemple lorsqu’elle détecte un téléviseur ou se jumelle avec celui-ci.
 
-Sans accès au réseau local, qu’iOS demande à l’Utilisateur d’autoriser, cette Application ne peut ni détecter ni commander de téléviseurs.
+Sans accès au réseau local, qu’iOS et macOS demandent à l’Utilisateur d’autoriser, cette Application ne peut ni détecter ni commander de téléviseurs. Sans accès au micro, qu’iOS demande à l’Utilisateur d’autoriser, seule la recherche vocale ne fonctionne pas.
 
 Les Utilisateurs qui ont des doutes quant aux Données personnelles requises sont invités à contacter le Propriétaire.
 
@@ -53,13 +55,35 @@ Les Utilisateurs sont responsables de toutes les Données personnelles de tiers 
 
 Pour détecter les téléviseurs, cette Application effectue une recherche sur le réseau local de l’Utilisateur, une fois que l’Utilisateur l’y a autorisée. Elle communique ensuite directement avec le téléviseur via le réseau local. Les appuis sur les touches et le texte saisi sont transmis directement au téléviseur.
 
-Les informations relatives aux téléviseurs de l’Utilisateur sont conservées sur l’iPhone ou l’iPad de l’Utilisateur, les clés de jumelage étant stockées dans le trousseau de cet appareil. Sur un iPhone, elles sont également envoyées à l’Apple Watch de l’Utilisateur, afin que celle-ci puisse commander les mêmes téléviseurs. Elles ne sont envoyées ni au Propriétaire ni à qui que ce soit d’autre.
+Les informations relatives aux téléviseurs de l’Utilisateur sont conservées sur l’iPhone, l’iPad ou le Mac de l’Utilisateur, les clés de jumelage étant stockées dans le trousseau de cet appareil. Sur un iPhone, elles sont également envoyées à l’Apple Watch de l’Utilisateur, afin que celle-ci puisse commander les mêmes téléviseurs. Elles ne sont jamais envoyées au Propriétaire. Elles ne quittent les appareils de l’Utilisateur que par l’intermédiaire de son propre trousseau iCloud et de ses propres sauvegardes, comme décrit ci-dessous.
+
+### Partage des téléviseurs entre les appareils de l’Utilisateur
+
+Si le trousseau iCloud est activé, les informations relatives aux téléviseurs de l’Utilisateur, y compris les clés de jumelage, y sont également conservées. Les autres iPhone, iPad et Mac de l’Utilisateur connectés au même compte Apple peuvent alors commander les mêmes téléviseurs sans nouveau jumelage.
+
+Le trousseau iCloud est fourni par Apple conformément à la politique de confidentialité d’Apple, et il est chiffré de bout en bout : ni le Propriétaire ni Apple ne peuvent lire ce qu’il contient. L’Utilisateur peut le désactiver à tout moment dans les réglages de son appareil.
+
+Lorsque l’Utilisateur supprime un téléviseur dans Appareils, celui-ci est également supprimé des autres appareils de l’Utilisateur, avec sa clé de jumelage, à la prochaine ouverture de cette Application sur ces appareils. L’identifiant du téléviseur supprimé et la date sont conservés, afin que les autres appareils sachent qu’ils doivent le supprimer.
+
+### Sauvegardes
+
+Comme pour les autres apps, les sauvegardes que l’Utilisateur fait de son appareil, avec iCloud ou sur un ordinateur, comprennent les réglages de cette Application ainsi que les noms, modèles et adresses réseau des téléviseurs de l’Utilisateur. Les clés de jumelage n’y figurent qu’en tant qu’éléments du trousseau, qui est chiffré par Apple. Ces sauvegardes appartiennent à l’Utilisateur, et le Propriétaire n’y a pas accès.
+
+### Recherche vocale
+
+Sur un iPhone ou un iPad, l’Utilisateur peut énoncer une recherche à voix haute au lieu de la saisir. Cette Application n’utilise le micro que pendant que la recherche vocale écoute, et uniquement après que l’Utilisateur l’y a autorisée.
+
+Ce que dit l’Utilisateur est converti en texte sur l’appareil, par la reconnaissance vocale intégrée à iOS et iPadOS. Le son n’est pas conservé et n’est envoyé ni au Propriétaire, ni à Apple, ni à qui que ce soit d’autre. La première fois qu’une langue est utilisée, l’appareil peut télécharger auprès d’Apple ce dont il a besoin pour reconnaître cette langue.
+
+Le texte est saisi sur le téléviseur de l’Utilisateur. Il est également conservé avec les textes récents sur l’appareil, sauf si l’Utilisateur a désactivé « Mémoriser le texte saisi » dans les Réglages.
+
+L’Utilisateur peut désactiver l’accès au micro à tout moment dans les réglages de son appareil.
 
 ### Achats
 
 Les achats sont effectués via l’Apple App Store et traités par Apple conformément à sa propre politique de confidentialité. Le Propriétaire ne reçoit jamais les informations de paiement de l’Utilisateur.
 
-Cette Application reçoit d’Apple des informations indiquant quels Produits l’Utilisateur a achetés et quand cette Application a été téléchargée pour la première fois, afin de débloquer Premium+ et de déterminer la période gratuite de l’app Apple Watch. Elle enregistre également sur l’iPhone ou l’iPad la date à laquelle elle a été ouverte pour la première fois.
+Cette Application reçoit d’Apple des informations indiquant quels Produits l’Utilisateur a achetés et quand cette Application a été téléchargée pour la première fois, afin de débloquer Premium+ et de déterminer la période gratuite de l’app Apple Watch. Elle enregistre également sur l’appareil de l’Utilisateur la date à laquelle elle a été ouverte pour la première fois.
 
 ### Apple Watch
 
@@ -67,19 +91,19 @@ L’app Apple Watch communique avec cette Application sur l’iPhone au moyen de
 
 ### E-mails d’assistance
 
-Lorsque l’Utilisateur touche Assistance dans les Réglages de cette Application, un nouvel e-mail s’ouvre dans l’app de messagerie de l’Utilisateur. Il contient déjà la version de cette Application, la version d’iOS ou d’iPadOS, le modèle de l’iPhone ou de l’iPad ainsi que la marque et le modèle du téléviseur utilisé. L’Utilisateur peut modifier ou supprimer ces informations avant l’envoi, et rien n’est envoyé à moins que l’Utilisateur n’envoie l’e-mail.
+Lorsque l’Utilisateur touche Assistance dans les Réglages de cette Application, un nouvel e-mail s’ouvre dans l’app de messagerie de l’Utilisateur. Il contient déjà la version de cette Application, la version d’iOS, d’iPadOS ou de macOS, le modèle de l’appareil ainsi que la marque et le modèle du téléviseur utilisé. L’Utilisateur peut modifier ou supprimer ces informations avant l’envoi, et rien n’est envoyé à moins que l’Utilisateur n’envoie l’e-mail.
 
 Le Propriétaire utilise les e-mails d’assistance uniquement pour y répondre.
 
 ### Données provenant d’Apple
 
-Si l’Utilisateur a choisi, dans les réglages de son iPhone ou de son iPad, de partager des données d’analyse avec les développeurs d’apps, Apple peut fournir au Propriétaire des rapports de plantage et des statistiques d’utilisation anonymes concernant cette Application. Ce partage est régi par la politique de confidentialité d’Apple, et les Utilisateurs peuvent le désactiver à tout moment dans ces réglages.
+Si l’Utilisateur a choisi, dans les réglages de son iPhone, de son iPad ou de son Mac, de partager des données d’analyse avec les développeurs d’apps, Apple peut fournir au Propriétaire des rapports de plantage et des statistiques d’utilisation anonymes concernant cette Application. Ce partage est régi par la politique de confidentialité d’Apple, et les Utilisateurs peuvent le désactiver à tout moment dans ces réglages.
 
 ## Modalités et lieu du traitement des Données
 
 ### Méthodes de traitement
 
-La plupart des Données ne quittent jamais les appareils de l’Utilisateur, où elles sont protégées par iOS et watchOS. Le Propriétaire prend les mesures de sécurité appropriées afin d’empêcher l’accès, la divulgation, la modification ou la destruction non autorisés des Données qu’il reçoit.
+La plupart des Données ne quittent jamais les appareils de l’Utilisateur, où elles sont protégées par iOS, iPadOS, macOS et watchOS. Le Propriétaire prend les mesures de sécurité appropriées afin d’empêcher l’accès, la divulgation, la modification ou la destruction non autorisés des Données qu’il reçoit.
 
 Les e-mails d’assistance sont lus uniquement par le Propriétaire et par les personnes que le Propriétaire a autorisées à y répondre. Ils sont stockés chez le fournisseur de messagerie électronique du Propriétaire, qui agit en qualité de Sous-traitant pour le compte du Propriétaire. La liste à jour de ces parties peut être demandée au Propriétaire à tout moment.
 
@@ -99,7 +123,7 @@ Dans tous les cas, le Propriétaire aidera volontiers à clarifier la base jurid
 
 ### Lieu
 
-Les Données conservées sur les appareils de l’Utilisateur restent sur ces appareils. Les e-mails d’assistance sont traités dans les locaux d’exploitation du Propriétaire et en tout lieu où se trouve le fournisseur de messagerie électronique du Propriétaire.
+Les Données conservées sur les appareils de l’Utilisateur restent sur ces appareils, ainsi que dans le propre trousseau iCloud et les propres sauvegardes de l’Utilisateur lorsque celui-ci les a activés. Les e-mails d’assistance sont traités dans les locaux d’exploitation du Propriétaire et en tout lieu où se trouve le fournisseur de messagerie électronique du Propriétaire.
 
 Selon la localisation de l’Utilisateur, cela peut impliquer le transfert des Données de l’Utilisateur vers un pays autre que le sien. Les Utilisateurs ont le droit d’être informés de la base juridique des transferts de Données vers un pays situé en dehors de l’Union européenne ou vers toute organisation internationale régie par le droit international public ou créée par deux pays ou plus, telle que l’ONU, ainsi que des mesures de sécurité prises par le Propriétaire pour protéger leurs Données.
 
@@ -111,7 +135,9 @@ Les Données personnelles sont traitées et conservées aussi longtemps que l’
 
 Par conséquent :
 
-* Les Données conservées sur les appareils de l’Utilisateur y restent jusqu’à ce que l’Utilisateur les supprime : en supprimant un téléviseur dans Appareils ou en supprimant cette Application.
+* Les Données conservées sur les appareils de l’Utilisateur et dans le trousseau iCloud y restent jusqu’à ce que l’Utilisateur les supprime. La suppression d’un téléviseur dans Appareils efface ses informations et sa clé de jumelage des appareils de l’Utilisateur et du trousseau iCloud. Le certificat que cette Application crée pour elle-même sur chaque appareil, afin de se connecter aux téléviseurs Google TV, n’est pas lié à un téléviseur en particulier et reste dans le trousseau de cet appareil.
+* La suppression de cette Application d’un iPhone ou d’un iPad efface ses réglages et sa liste de téléviseurs de cet appareil, mais pas ce qui se trouve dans le trousseau ou dans le trousseau iCloud. Pour supprimer également les clés de jumelage, l’Utilisateur doit supprimer les téléviseurs dans Appareils avant de supprimer cette Application.
+* Les sauvegardes sont conservées aussi longtemps que l’Utilisateur les garde.
 * Les e-mails d’assistance sont conservés aussi longtemps que nécessaire pour y répondre et pour assurer tout suivi éventuel, sauf si la loi impose au Propriétaire de les conserver plus longtemps.
 
 Le Propriétaire peut être tenu de conserver des Données personnelles pendant une période plus longue chaque fois que cela est requis pour l’exécution d’une obligation légale ou sur ordre d’une autorité.
@@ -128,7 +154,7 @@ Pour obtenir des informations précises sur les Données personnelles utilisées
 
 Les Utilisateurs peuvent exercer certains droits concernant leurs Données traitées par le Propriétaire.
 
-Comme la quasi-totalité des Données est conservée uniquement sur les propres appareils de l’Utilisateur, les Utilisateurs peuvent exercer eux-mêmes bon nombre de ces droits : supprimer un téléviseur dans Appareils ou supprimer cette Application efface les Données correspondantes.
+Comme la quasi-totalité des Données est conservée uniquement sur les propres appareils de l’Utilisateur, ainsi que dans son propre trousseau iCloud et ses propres sauvegardes, les Utilisateurs peuvent exercer eux-mêmes bon nombre de ces droits, comme décrit dans « Durée de conservation ».
 
 En particulier, les Utilisateurs ont le droit de faire ce qui suit :
 
@@ -191,7 +217,7 @@ La présente politique de confidentialité est disponible en anglais et dans d�
 * **Utilisateur :** la personne qui utilise cette Application et à laquelle se rapportent les Données personnelles.
 * **Sous-traitant :** toute personne physique ou morale qui traite des Données personnelles pour le compte du Propriétaire, comme décrit dans la présente politique de confidentialité.
 * **Propriétaire (ou Responsable du traitement) :** la personne physique ou morale désignée au début de la présente politique de confidentialité, qui détermine les finalités et les moyens du traitement des Données personnelles.
-* **Cette Application (ou Cingle Remote) :** l’app pour iPhone, iPad et Apple Watch au moyen de laquelle le Service est fourni.
+* **Cette Application (ou Cingle Remote) :** l’app pour iPhone, iPad, Mac et Apple Watch au moyen de laquelle le Service est fourni.
 * **Service :** le service fourni par cette Application tel que décrit dans les Conditions générales et dans cette Application : la commande de téléviseurs via le réseau local de l’Utilisateur.
 * **Produit :** toute fonctionnalité ou tout service proposé à l’achat dans cette Application, tel que Premium+.
 * **Union européenne (ou UE) :** l’ensemble des États membres actuels de l’Union européenne et de l’Espace économique européen.

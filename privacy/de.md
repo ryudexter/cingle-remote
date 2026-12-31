@@ -1,6 +1,6 @@
 # Datenschutzerklärung von Cingle Remote
 
-Zuletzt aktualisiert: 28. November 2026
+Zuletzt aktualisiert: 30. Dezember 2026
 
 Diese Anwendung verarbeitet nur sehr wenige personenbezogene Daten und speichert fast alle davon auf den eigenen Geräten des Nutzers. Sie zeigt keine Werbung an, verwendet keine Analyse- oder Tracking-Dienste und sendet keine Daten an Server, die vom Anbieter betrieben werden.
 
@@ -8,7 +8,8 @@ Diese Anwendung verarbeitet nur sehr wenige personenbezogene Daten und speichert
 
 ### Personenbezogene Daten, die für die folgenden Zwecke verarbeitet werden
 
-* **Steuerung von Fernsehern:** die Namen, Modelle und Netzwerkadressen der Fernseher im WLAN des Nutzers sowie die zum Koppeln mit ihnen erforderlichen Schlüssel. Gespeichert auf dem iPhone oder iPad des Nutzers und auf der Apple Watch des Nutzers.
+* **Steuerung von Fernsehern:** die Namen, Modelle und Netzwerkadressen der Fernseher im WLAN des Nutzers sowie die zum Koppeln mit ihnen erforderlichen Schlüssel. Gespeichert auf dem iPhone, iPad und Mac des Nutzers, auf der Apple Watch des Nutzers, im eigenen iCloud-Schlüsselbund des Nutzers, wenn dieser aktiviert ist, und in den eigenen Geräte-Backups des Nutzers.
+* **Sprachsuche:** das, was der Nutzer sagt, während er die Sprachsuche auf einem iPhone oder iPad verwendet. Es wird auf dem Gerät in Text umgewandelt. Der Ton wird weder gespeichert noch irgendwohin gesendet.
 * **Käufe:** die Abwicklung erfolgt durch Apple. Diese Anwendung erhält von Apple die Information, welche Produkte der Nutzer gekauft hat und wann diese Anwendung erstmals heruntergeladen wurde.
 * **Support:** die E-Mails, die Nutzer von sich aus an den Anbieter senden.
 
@@ -34,14 +35,15 @@ Zu den Arten personenbezogener Daten, die diese Anwendung verarbeitet, gehören:
 
 * **Informationen zu Fernsehern:** der Name, das Modell, die Marke und die IP-Adresse jedes Fernsehers, der im lokalen Netzwerk des Nutzers gefunden oder vom Nutzer hinzugefügt wurde, seine MAC-Adresse, sofern der Fernseher sie übermittelt, sowie die mit dem Fernseher ausgetauschten Kopplungsschlüssel, Tokens und Zertifikate.
 * **Kaufinformationen:** welche Produkte der Nutzer gekauft hat, ob ein Abonnement aktiv ist und wann es endet, sowie das Datum, an dem diese Anwendung erstmals heruntergeladen wurde, jeweils wie von Apple bereitgestellt.
+* **Spracheingaben:** der Ton vom Mikrofon, während die Sprachsuche zuhört, und der daraus erzeugte Text.
 * **Einstellungen:** die vom Nutzer in dieser Anwendung getroffene Auswahl, etwa zu haptischem Feedback, zur Sprache und zu den auf der Fernbedienung angezeigten App-Tasten.
 * **Support-Informationen:** der Inhalt jeder E-Mail, die der Nutzer an den Anbieter sendet, die E-Mail-Adresse des Nutzers sowie die technischen Angaben, die der E-Mail wie nachstehend beschrieben hinzugefügt werden.
 
-Tastendrücke und mit der Tastatur dieser Anwendung eingegebener Text werden ausschließlich an den Fernseher des Nutzers gesendet. Die zuletzt von einem Gerät gesendeten Texte werden zudem auf diesem Gerät gespeichert, damit sie erneut gesendet werden können, bis der Nutzer sie löscht; sie werden nirgendwohin sonst gesendet.
+Tastendrücke und mit der Tastatur dieser Anwendung eingegebener Text werden ausschließlich an den Fernseher des Nutzers gesendet. Die zuletzt von einem Gerät gesendeten Texte, einschließlich der Suchanfragen mit der Sprachsuche, werden zudem auf diesem Gerät gespeichert, damit sie erneut gesendet werden können, bis der Nutzer sie löscht; sie werden nirgendwohin sonst gesendet.
 
 Personenbezogene Daten werden vom Nutzer bereitgestellt, etwa wenn er dem Anbieter schreibt, oder entstehen bei der Nutzung dieser Anwendung, etwa wenn sie einen Fernseher findet oder sich mit ihm koppelt.
 
-Ohne Zugriff auf das lokale Netzwerk, um dessen Erlaubnis iOS den Nutzer bittet, kann diese Anwendung keine Fernseher finden oder steuern.
+Ohne Zugriff auf das lokale Netzwerk, für den iOS und macOS den Nutzer um Erlaubnis bitten, kann diese Anwendung keine Fernseher finden oder steuern. Ohne Zugriff auf das Mikrofon, für den iOS den Nutzer um Erlaubnis bittet, funktioniert nur die Sprachsuche nicht.
 
 Nutzer, die sich nicht sicher sind, welche personenbezogenen Daten erforderlich sind, können sich gerne an den Anbieter wenden.
 
@@ -53,13 +55,35 @@ Die Nutzer sind für alle personenbezogenen Daten Dritter verantwortlich, die ü
 
 Um Fernseher zu finden, durchsucht diese Anwendung das lokale Netzwerk des Nutzers, nachdem der Nutzer dies erlaubt hat. Anschließend kommuniziert sie über das lokale Netzwerk direkt mit dem Fernseher. Tastendrücke und eingegebener Text gehen direkt an den Fernseher.
 
-Die Angaben zu den Fernsehern des Nutzers werden auf dem iPhone oder iPad des Nutzers gespeichert, die Kopplungsschlüssel im Schlüsselbund dieses Geräts. Auf einem iPhone werden sie außerdem an die Apple Watch des Nutzers gesendet, damit diese dieselben Fernseher steuern kann. Sie werden weder an den Anbieter noch an Dritte gesendet.
+Die Angaben zu den Fernsehern des Nutzers werden auf dem iPhone, iPad oder Mac des Nutzers gespeichert, die Kopplungsschlüssel im Schlüsselbund dieses Geräts. Auf einem iPhone werden sie außerdem an die Apple Watch des Nutzers gesendet, damit diese dieselben Fernseher steuern kann. Sie werden niemals an den Anbieter gesendet. Sie verlassen die Geräte des Nutzers nur über den eigenen iCloud-Schlüsselbund und die eigenen Backups des Nutzers, wie nachstehend beschrieben.
+
+### Gemeinsame Nutzung von Fernsehern auf den Geräten des Nutzers
+
+Wenn der iCloud-Schlüsselbund aktiviert ist, werden die Angaben zu den Fernsehern des Nutzers, einschließlich der Kopplungsschlüssel, auch dort gespeichert. Die anderen iPhones, iPads und Macs des Nutzers, die mit demselben Apple Account angemeldet sind, können dann dieselben Fernseher steuern, ohne erneut gekoppelt zu werden.
+
+Der iCloud-Schlüsselbund wird von Apple gemäß der Datenschutzrichtlinie von Apple bereitgestellt und ist Ende-zu-Ende-verschlüsselt: Weder der Anbieter noch Apple kann lesen, was darin enthalten ist. Der Nutzer kann ihn jederzeit in den Einstellungen seines Geräts deaktivieren.
+
+Wenn der Nutzer einen Fernseher unter „Geräte“ entfernt, wird dieser samt seinem Kopplungsschlüssel auch von den anderen Geräten des Nutzers entfernt, sobald diese Anwendung dort das nächste Mal geöffnet wird. Die Kennung des entfernten Fernsehers und das Datum werden gespeichert, damit die anderen Geräte wissen, dass sie ihn entfernen müssen.
+
+### Backups
+
+Wie bei anderen Apps enthalten die Backups, die der Nutzer mit iCloud oder auf einem Computer von seinem Gerät erstellt, die Einstellungen dieser Anwendung sowie die Namen, Modelle und Netzwerkadressen der Fernseher des Nutzers. Die Kopplungsschlüssel sind darin nur als Teil des Schlüsselbunds enthalten, den Apple verschlüsselt. Diese Backups gehören dem Nutzer, und der Anbieter hat keinen Zugriff darauf.
+
+### Sprachsuche
+
+Auf einem iPhone oder iPad kann der Nutzer eine Suche sprechen, statt sie einzutippen. Diese Anwendung verwendet das Mikrofon nur, während die Sprachsuche zuhört, und nur, nachdem der Nutzer dies erlaubt hat.
+
+Was der Nutzer sagt, wird auf dem Gerät durch die in iOS und iPadOS integrierte Spracherkennung in Text umgewandelt. Der Ton wird nicht gespeichert und weder an den Anbieter noch an Apple oder an Dritte gesendet. Wenn eine Sprache zum ersten Mal verwendet wird, lädt das Gerät möglicherweise von Apple herunter, was es zum Erkennen dieser Sprache benötigt.
+
+Der Text wird auf dem Fernseher des Nutzers eingegeben. Er wird außerdem mit den zuletzt gesendeten Texten auf dem Gerät gespeichert, es sei denn, der Nutzer hat „Eingegebenen Text merken“ in den Einstellungen deaktiviert.
+
+Der Nutzer kann den Zugriff auf das Mikrofon jederzeit in den Einstellungen seines Geräts deaktivieren.
 
 ### Käufe
 
 Käufe erfolgen über den Apple App Store und werden von Apple gemäß der eigenen Datenschutzrichtlinie von Apple abgewickelt. Der Anbieter erhält niemals die Zahlungsdaten des Nutzers.
 
-Diese Anwendung erhält von Apple die Information, welche Produkte der Nutzer gekauft hat und wann diese Anwendung erstmals heruntergeladen wurde, um Premium+ freizuschalten und den kostenlosen Zeitraum der Apple Watch-App zu ermitteln. Außerdem speichert sie auf dem iPhone oder iPad das Datum, an dem sie zum ersten Mal geöffnet wurde.
+Diese Anwendung erhält von Apple die Information, welche Produkte der Nutzer gekauft hat und wann diese Anwendung erstmals heruntergeladen wurde, um Premium+ freizuschalten und den kostenlosen Zeitraum der Apple Watch-App zu ermitteln. Außerdem speichert sie auf dem Gerät des Nutzers das Datum, an dem sie zum ersten Mal geöffnet wurde.
 
 ### Apple Watch
 
@@ -67,19 +91,19 @@ Die Apple Watch-App kommuniziert über die Verbindung von Apple zwischen den bei
 
 ### Support-E-Mails
 
-Wenn der Nutzer in den Einstellungen dieser Anwendung auf Support tippt, öffnet sich in der E-Mail-App des Nutzers eine neue E-Mail. Sie enthält bereits die Version dieser Anwendung, die iOS- oder iPadOS-Version, das iPhone- oder iPad-Modell sowie die Marke und das Modell des verwendeten Fernsehers. Der Nutzer kann diese Angaben vor dem Senden ändern oder löschen, und es wird nichts gesendet, solange der Nutzer die E-Mail nicht sendet.
+Wenn der Nutzer in den Einstellungen dieser Anwendung auf Support tippt, öffnet sich in der E-Mail-App des Nutzers eine neue E-Mail. Sie enthält bereits die Version dieser Anwendung, die iOS-, iPadOS- oder macOS-Version, das Gerätemodell sowie die Marke und das Modell des verwendeten Fernsehers. Der Nutzer kann diese Angaben vor dem Senden ändern oder löschen, und es wird nichts gesendet, solange der Nutzer die E-Mail nicht sendet.
 
 Der Anbieter verwendet Support-E-Mails ausschließlich, um sie zu beantworten.
 
 ### Daten von Apple
 
-Wenn sich der Nutzer in den Einstellungen seines iPhone oder iPad dafür entschieden hat, Analysedaten mit App-Entwicklern zu teilen, kann Apple dem Anbieter Absturzberichte und anonyme Nutzungsstatistiken zu dieser Anwendung bereitstellen. Dies unterliegt der Datenschutzrichtlinie von Apple, und die Nutzer können es jederzeit in diesen Einstellungen deaktivieren.
+Wenn sich der Nutzer in den Einstellungen seines iPhone, iPad oder Mac dafür entschieden hat, Analysedaten mit App-Entwicklern zu teilen, kann Apple dem Anbieter Absturzberichte und anonyme Nutzungsstatistiken zu dieser Anwendung bereitstellen. Dies unterliegt der Datenschutzrichtlinie von Apple, und die Nutzer können es jederzeit in diesen Einstellungen deaktivieren.
 
 ## Art und Ort der Verarbeitung der Daten
 
 ### Verarbeitungsmethoden
 
-Die meisten Daten verlassen niemals die Geräte des Nutzers, wo sie durch iOS und watchOS geschützt werden. Der Anbieter trifft geeignete Sicherheitsmaßnahmen, um unbefugten Zugriff, unbefugte Offenlegung, Veränderung oder unbefugte Vernichtung der Daten, die er erhält, zu verhindern.
+Die meisten Daten verlassen niemals die Geräte des Nutzers, wo sie durch iOS, iPadOS, macOS und watchOS geschützt werden. Der Anbieter trifft geeignete Sicherheitsmaßnahmen, um unbefugten Zugriff, unbefugte Offenlegung, Veränderung oder unbefugte Vernichtung der Daten, die er erhält, zu verhindern.
 
 Support-E-Mails werden ausschließlich vom Anbieter und von Personen gelesen, die der Anbieter zu ihrer Beantwortung befugt hat. Sie werden beim E-Mail-Dienstleister des Anbieters gespeichert, der für den Anbieter als Auftragsverarbeiter tätig ist. Die aktuelle Liste dieser Beteiligten kann jederzeit beim Anbieter angefordert werden.
 
@@ -99,7 +123,7 @@ In jedem Fall hilft der Anbieter gerne dabei, die konkrete Rechtsgrundlage zu kl
 
 ### Ort
 
-Daten, die auf den Geräten des Nutzers gespeichert sind, verbleiben auf diesen Geräten. Support-E-Mails werden in den Betriebsstätten des Anbieters sowie an jedem Ort verarbeitet, an dem sich der E-Mail-Dienstleister des Anbieters befindet.
+Daten, die auf den Geräten des Nutzers gespeichert sind, verbleiben auf diesen Geräten sowie im eigenen iCloud-Schlüsselbund und in den eigenen Backups des Nutzers, sofern der Nutzer diese aktiviert hat. Support-E-Mails werden in den Betriebsstätten des Anbieters sowie an jedem Ort verarbeitet, an dem sich der E-Mail-Dienstleister des Anbieters befindet.
 
 Je nach Standort des Nutzers kann dies eine Übermittlung der Daten des Nutzers in ein anderes Land als sein eigenes mit sich bringen. Die Nutzer haben das Recht, Auskunft über die Rechtsgrundlage der Übermittlung von Daten in ein Land außerhalb der Europäischen Union oder an eine internationale Organisation, die dem Völkerrecht unterliegt oder von zwei oder mehr Ländern gegründet wurde, wie etwa die UNO, sowie über die vom Anbieter zum Schutz ihrer Daten ergriffenen Sicherheitsmaßnahmen zu erhalten.
 
@@ -111,7 +135,9 @@ Personenbezogene Daten werden so lange verarbeitet und gespeichert, wie es der Z
 
 Daher gilt:
 
-* Daten, die auf den Geräten des Nutzers gespeichert sind, verbleiben dort, bis der Nutzer sie entfernt: durch Entfernen eines Fernsehers unter „Geräte“ oder durch Löschen dieser Anwendung.
+* Daten, die auf den Geräten des Nutzers und im iCloud-Schlüsselbund gespeichert sind, verbleiben dort, bis der Nutzer sie entfernt. Durch das Entfernen eines Fernsehers unter „Geräte“ werden seine Angaben und sein Kopplungsschlüssel von den Geräten des Nutzers und aus dem iCloud-Schlüsselbund gelöscht. Das Zertifikat, das diese Anwendung auf jedem Gerät für sich selbst erstellt, um sich mit Google TV-Fernsehern zu verbinden, ist nicht an einen einzelnen Fernseher gebunden und verbleibt im Schlüsselbund dieses Geräts.
+* Durch das Löschen dieser Anwendung von einem iPhone oder iPad werden ihre Einstellungen und ihre Liste der Fernseher von diesem Gerät entfernt, nicht jedoch, was sich im Schlüsselbund oder im iCloud-Schlüsselbund befindet. Um auch die Kopplungsschlüssel zu löschen, sollte der Nutzer die Fernseher unter „Geräte“ entfernen, bevor er diese Anwendung löscht.
+* Backups bleiben so lange bestehen, wie der Nutzer sie aufbewahrt.
 * Support-E-Mails werden so lange aufbewahrt, wie es für ihre Beantwortung und die Bearbeitung etwaiger Folgeanfragen erforderlich ist, sofern das Gesetz den Anbieter nicht zu einer längeren Aufbewahrung verpflichtet.
 
 Der Anbieter kann verpflichtet sein, personenbezogene Daten für einen längeren Zeitraum aufzubewahren, wenn dies zur Erfüllung einer rechtlichen Verpflichtung oder auf Anordnung einer Behörde erforderlich ist.
@@ -128,7 +154,7 @@ Genauere Informationen zu den für die einzelnen Zwecke verwendeten personenbezo
 
 Die Nutzer können bestimmte Rechte in Bezug auf ihre vom Anbieter verarbeiteten Daten ausüben.
 
-Da fast alle Daten ausschließlich auf den eigenen Geräten des Nutzers gespeichert sind, können die Nutzer viele dieser Rechte selbst ausüben: Durch das Entfernen eines Fernsehers unter „Geräte“ oder durch Löschen dieser Anwendung werden die entsprechenden Daten entfernt.
+Da fast alle Daten ausschließlich auf den eigenen Geräten des Nutzers sowie in seinem eigenen iCloud-Schlüsselbund und seinen eigenen Backups gespeichert sind, können die Nutzer viele dieser Rechte selbst ausüben, wie unter „Speicherdauer“ beschrieben.
 
 Insbesondere haben die Nutzer das Recht, Folgendes zu tun:
 
@@ -191,7 +217,7 @@ Diese Datenschutzerklärung ist auf Englisch und in weiteren Sprachen verfügbar
 * **Nutzer:** die Person, die diese Anwendung nutzt und auf die sich die personenbezogenen Daten beziehen.
 * **Auftragsverarbeiter:** eine natürliche oder juristische Person, die personenbezogene Daten im Auftrag des Anbieters verarbeitet, wie in dieser Datenschutzerklärung beschrieben.
 * **Anbieter (oder Verantwortlicher):** die natürliche oder juristische Person, die zu Beginn dieser Datenschutzerklärung genannt ist und über die Zwecke und Mittel der Verarbeitung personenbezogener Daten entscheidet.
-* **Diese Anwendung (oder Cingle Remote):** die App für iPhone, iPad und Apple Watch, über die der Dienst bereitgestellt wird.
+* **Diese Anwendung (oder Cingle Remote):** die App für iPhone, iPad, Mac und Apple Watch, über die der Dienst bereitgestellt wird.
 * **Dienst:** der von dieser Anwendung bereitgestellte Dienst, wie in den Nutzungsbedingungen und in dieser Anwendung beschrieben: die Steuerung von Fernsehern über das lokale Netzwerk des Nutzers.
 * **Produkt:** jede Funktion oder Dienstleistung, die in dieser Anwendung zum Kauf angeboten wird, wie etwa Premium+.
 * **Europäische Union (oder EU):** alle derzeitigen Mitgliedstaaten der Europäischen Union und des Europäischen Wirtschaftsraums.
