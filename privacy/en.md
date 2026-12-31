@@ -1,6 +1,6 @@
 # Privacy Policy of Cingle Remote
 
-Last updated: 28 November 2026
+Last updated: 30 December 2026
 
 This Application handles very little Personal Data, and keeps almost all of it on the User’s own devices. It shows no advertising, uses no analytics or tracking services, and sends no Data to servers run by the Owner.
 
@@ -8,7 +8,8 @@ This Application handles very little Personal Data, and keeps almost all of it o
 
 ### Personal Data processed for the following purposes
 
-* **Controlling TVs:** the names, models and network addresses of the TVs on the User’s Wi-Fi network, and the keys needed to pair with them. Kept on the User’s iPhone or iPad, and on the User’s Apple Watch.
+* **Controlling TVs:** the names, models and network addresses of the TVs on the User’s Wi-Fi network, and the keys needed to pair with them. Kept on the User’s iPhone, iPad and Mac, on the User’s Apple Watch, in the User’s own iCloud Keychain when it is on, and in the User’s own device backups.
+* **Voice Search:** what the User says while using Voice Search on an iPhone or iPad. It is turned into text on the device. The sound is not kept or sent anywhere.
 * **Purchases:** handled by Apple. This Application receives from Apple which Products the User has bought and when this Application was first downloaded.
 * **Support:** the emails that Users choose to send to the Owner.
 
@@ -34,14 +35,15 @@ Among the types of Personal Data that this Application processes, there are:
 
 * **TV information:** the name, model, brand and IP address of each TV found on the User’s local network or added by the User, its MAC address when the TV reports it, and the pairing keys, tokens and certificates exchanged with the TV.
 * **Purchase information:** which Products the User has bought, whether a subscription is active and when it ends, and the date this Application was first downloaded, all as provided by Apple.
+* **Speech:** the sound from the microphone while Voice Search is listening, and the text made from it.
 * **Settings:** the User’s choices in this Application, such as haptic feedback, language and the app buttons shown on the remote.
 * **Support information:** the content of any email the User sends to the Owner, the User’s email address, and the technical details added to it as described below.
 
-Key presses and text typed with this Application’s keyboard are sent only to the User’s TV. The most recent texts sent from a device are also kept on that device, so they can be sent again, until the User deletes them; they are not sent anywhere else.
+Key presses and text typed with this Application’s keyboard are sent only to the User’s TV. The most recent texts sent from a device, including searches made with Voice Search, are also kept on that device, so they can be sent again, until the User deletes them; they are not sent anywhere else.
 
 Personal Data is provided by the User, for example when writing to the Owner, or is created when this Application is used, for example when it finds or pairs with a TV.
 
-Without access to the local network, which iOS asks the User to allow, this Application cannot find or control TVs.
+Without access to the local network, which iOS and macOS ask the User to allow, this Application cannot find or control TVs. Without access to the microphone, which iOS asks the User to allow, only Voice Search does not work.
 
 Users who are uncertain about which Personal Data is required are welcome to contact the Owner.
 
@@ -53,13 +55,35 @@ Users are responsible for any third-party Personal Data obtained, published or s
 
 To find TVs, this Application searches the User’s local network, after the User has allowed it to do so. It then communicates directly with the TV over the local network. Key presses and typed text go straight to the TV.
 
-The details of the User’s TVs are kept on the User’s iPhone or iPad, with the pairing keys in its Keychain. On an iPhone, they are also sent to the User’s Apple Watch, so that it can control the same TVs. They are not sent to the Owner or to anyone else.
+The details of the User’s TVs are kept on the User’s iPhone, iPad or Mac, with the pairing keys in its Keychain. On an iPhone, they are also sent to the User’s Apple Watch, so that it can control the same TVs. They are never sent to the Owner. They leave the User’s devices only through the User’s own iCloud Keychain and backups, as described below.
+
+### Sharing TVs between the User’s devices
+
+If iCloud Keychain is on, the details of the User’s TVs, including the pairing keys, are also kept there. The User’s other iPhones, iPads and Macs signed in to the same Apple Account can then control the same TVs without pairing again.
+
+iCloud Keychain is provided by Apple under Apple’s privacy policy, and is end-to-end encrypted: neither the Owner nor Apple can read what is in it. The User can turn it off at any time in the settings of their device.
+
+When the User removes a TV in Devices, it is removed from the User’s other devices too, with its pairing key, the next time this Application is opened there. The removed TV’s identifier and the date are kept, so that the other devices know to remove it.
+
+### Backups
+
+As with other apps, the backups the User makes of their device, with iCloud or on a computer, include this Application’s settings and the names, models and network addresses of the User’s TVs. The pairing keys are in them only as part of the Keychain, which Apple encrypts. These backups belong to the User, and the Owner has no access to them.
+
+### Voice Search
+
+On an iPhone or iPad, the User can speak a search instead of typing it. This Application uses the microphone only while Voice Search is listening, and only after the User has allowed it.
+
+What the User says is turned into text on the device, by the speech recognition built into iOS and iPadOS. The sound is not kept, and is not sent to the Owner, to Apple or to anyone else. The first time a language is used, the device may download what it needs to recognize that language from Apple.
+
+The text is typed on the User’s TV. It is also kept with the recent texts on the device, unless the User has turned off Remember Typed Text in Settings.
+
+The User can turn off access to the microphone at any time in the settings of their device.
 
 ### Purchases
 
 Purchases are made through the Apple App Store and processed by Apple under Apple’s own privacy policy. The Owner never receives the User’s payment details.
 
-This Application receives from Apple which Products the User has bought and when this Application was first downloaded, to unlock Premium+ and to work out the free period of the Apple Watch app. It also records on the iPhone or iPad the date it was first opened.
+This Application receives from Apple which Products the User has bought and when this Application was first downloaded, to unlock Premium+ and to work out the free period of the Apple Watch app. It also records on the User’s device the date it was first opened.
 
 ### Apple Watch
 
@@ -67,19 +91,19 @@ The Apple Watch app communicates with this Application on the iPhone through App
 
 ### Support emails
 
-When the User taps Support in the Settings of this Application, a new email opens in the User’s mail app. It already contains the version of this Application, the iOS or iPadOS version, the iPhone or iPad model, and the brand and model of the TV in use. The User can change or delete these details before sending, and nothing is sent unless the User sends the email.
+When the User taps Support in the Settings of this Application, a new email opens in the User’s mail app. It already contains the version of this Application, the iOS, iPadOS or macOS version, the device model, and the brand and model of the TV in use. The User can change or delete these details before sending, and nothing is sent unless the User sends the email.
 
 The Owner uses support emails only to answer them.
 
 ### Data from Apple
 
-If the User has chosen to share analytics with app developers in the settings of their iPhone or iPad, Apple may provide the Owner with crash reports and anonymous usage statistics about this Application. This is governed by Apple’s privacy policy, and Users can turn it off at any time in those settings.
+If the User has chosen to share analytics with app developers in the settings of their iPhone, iPad or Mac, Apple may provide the Owner with crash reports and anonymous usage statistics about this Application. This is governed by Apple’s privacy policy, and Users can turn it off at any time in those settings.
 
 ## Mode and place of processing the Data
 
 ### Methods of processing
 
-Most Data never leaves the User’s devices, where it is protected by iOS and watchOS. The Owner takes appropriate security measures to prevent unauthorized access, disclosure, modification, or unauthorized destruction of the Data it receives.
+Most Data never leaves the User’s devices, where it is protected by iOS, iPadOS, macOS and watchOS. The Owner takes appropriate security measures to prevent unauthorized access, disclosure, modification, or unauthorized destruction of the Data it receives.
 
 Support emails are read only by the Owner and by persons the Owner has authorized to answer them. They are stored with the Owner’s email provider, which acts as a Data Processor for the Owner. The updated list of these parties may be requested from the Owner at any time.
 
@@ -99,7 +123,7 @@ In any case, the Owner will gladly help to clarify the specific legal basis that
 
 ### Place
 
-Data kept on the User’s devices stays on those devices. Support emails are processed at the Owner’s operating offices and wherever the Owner’s email provider is located.
+Data kept on the User’s devices stays on those devices, and in the User’s own iCloud Keychain and backups where the User has turned them on. Support emails are processed at the Owner’s operating offices and wherever the Owner’s email provider is located.
 
 Depending on the User’s location, this may involve transferring the User’s Data to a country other than their own. Users are entitled to learn about the legal basis of Data transfers to a country outside the European Union or to any international organization governed by public international law or set up by two or more countries, such as the UN, and about the security measures taken by the Owner to safeguard their Data.
 
@@ -111,7 +135,9 @@ Personal Data shall be processed and stored for as long as required by the purpo
 
 Therefore:
 
-* Data kept on the User’s devices stays there until the User removes it: by removing a TV in Devices or by deleting this Application.
+* Data kept on the User’s devices and in iCloud Keychain stays there until the User removes it. Removing a TV in Devices deletes its details and its pairing key from the User’s devices and from iCloud Keychain. The certificate this Application makes for itself on each device, to connect to Google TVs, is not tied to one TV and stays in that device’s Keychain.
+* Deleting this Application from an iPhone or iPad removes its settings and its list of TVs from that device, but not what is in the Keychain or in iCloud Keychain. To delete the pairing keys too, the User should remove the TVs in Devices before deleting this Application.
+* Backups are kept for as long as the User keeps them.
 * Support emails are kept for as long as needed to answer them and to handle any follow-up, unless the law requires the Owner to keep them longer.
 
 The Owner may be obliged to retain Personal Data for a longer period whenever required to do so for the performance of a legal obligation or upon order of an authority.
@@ -128,7 +154,7 @@ For specific information about the Personal Data used for each purpose, the User
 
 Users may exercise certain rights regarding their Data processed by the Owner.
 
-Because almost all Data is kept only on the User’s own devices, Users can exercise many of these rights themselves: removing a TV in Devices or deleting this Application removes the corresponding Data.
+Because almost all Data is kept only on the User’s own devices and in the User’s own iCloud Keychain and backups, Users can exercise many of these rights themselves, as described in “Retention time”.
 
 In particular, Users have the right to do the following:
 
@@ -191,7 +217,7 @@ This privacy policy is available in English and in other languages. Translations
 * **User:** the person who uses this Application, and to whom the Personal Data refers.
 * **Data Processor:** a natural or legal person who processes Personal Data on behalf of the Owner, as described in this privacy policy.
 * **Owner (or Data Controller):** the natural or legal person named at the beginning of this privacy policy, who decides the purposes and means of the processing of Personal Data.
-* **This Application (or Cingle Remote):** the iPhone, iPad and Apple Watch app through which the Service is provided.
+* **This Application (or Cingle Remote):** the iPhone, iPad, Mac and Apple Watch app through which the Service is provided.
 * **Service:** the service provided by this Application as described in the Terms and Conditions and in this Application: controlling TVs over the User’s local network.
 * **Product:** any feature or service available for purchase in this Application, such as Premium+.
 * **European Union (or EU):** all current member states of the European Union and the European Economic Area.

@@ -1,6 +1,6 @@
 # Privacy Policy of Cingle Remote for Android
 
-Last updated: 28 November 2026
+Last updated: 30 December 2026
 
 This Application handles very little Personal Data, and keeps almost all of it on the User’s own devices. It shows no advertising, uses no analytics or tracking services, and sends no Data to servers run by the Owner.
 
@@ -9,6 +9,7 @@ This Application handles very little Personal Data, and keeps almost all of it o
 ### Personal Data processed for the following purposes
 
 * **Controlling TVs:** the names, models and network addresses of the TVs on the User’s Wi-Fi network, and the keys needed to pair with them. Kept on the User’s Android phone or tablet, in the User’s own encrypted Google backup when the User has turned it on, and on the User’s Wear OS watch.
+* **Voice Search:** what the User says while using Voice Search. It is turned into text by the speech recognition on the User’s device. This Application does not keep the sound.
 * **Purchases:** handled by Google Play. This Application receives from Google Play which Products the User has bought.
 * **Support:** the emails that Users choose to send to the Owner.
 
@@ -34,14 +35,15 @@ Among the types of Personal Data that this Application processes, there are:
 
 * **TV information:** the name, model, brand and IP address of each TV found on the User’s local network or added by the User, its MAC address when the TV reports it, and the pairing keys, tokens and certificates exchanged with the TV.
 * **Purchase information:** which Products the User has bought and whether a subscription is active, as provided by Google Play.
+* **Speech:** the sound from the microphone while Voice Search is listening, and the text made from it.
 * **Settings:** the User’s choices in this Application, such as haptic feedback, language, routines and the app buttons shown on the remote.
 * **Support information:** the content of any email the User sends to the Owner, the User’s email address, and the technical details added to it as described below.
 
-Key presses and text typed with this Application’s keyboard are sent only to the User’s TV. The most recent texts sent from a device are also kept on that device, so they can be sent again, until the User deletes them; they are not sent anywhere else.
+Key presses and text typed with this Application’s keyboard are sent only to the User’s TV. The most recent texts sent from a device, including searches made with Voice Search, are also kept on that device, so they can be sent again, until the User deletes them; they are not sent anywhere else.
 
 Personal Data is provided by the User, for example when writing to the Owner, or is created when this Application is used, for example when it finds or pairs with a TV.
 
-Without access to the local network, which newer versions of Android ask the User to allow, this Application cannot find or control TVs.
+Without access to the local network, which newer versions of Android ask the User to allow, this Application cannot find or control TVs. Without access to the microphone, which Android asks the User to allow, only Voice Search does not work.
 
 Users who are uncertain about which Personal Data is required are welcome to contact the Owner.
 
@@ -54,6 +56,18 @@ Users are responsible for any third-party Personal Data obtained, published or s
 To find TVs, this Application searches the User’s local network. It then communicates directly with the TV over the local network. Key presses and typed text go straight to the TV.
 
 The details of the User’s TVs are kept on the User’s Android phone or tablet. The pairing keys are encrypted there with a key that never leaves the device’s Android Keystore. They are not sent to the Owner or to anyone else.
+
+### Voice Search
+
+The User can speak a search instead of typing it. This Application uses the microphone only while Voice Search is listening, and only after the User has allowed it.
+
+On devices with Android 12 or later that offer speech recognition on the device itself, this Application uses it, and the sound is turned into text without leaving the device.
+
+On other devices, this Application uses the speech recognition service set up on the device, which is often Google’s, and asks it to work offline. That service may still send the sound to its provider to turn it into text, under the provider’s own privacy policy.
+
+In both cases, this Application does not keep the sound, and never sends it to the Owner. The text is typed on the User’s TV, and kept with the recent texts on the device.
+
+The User can turn off access to the microphone at any time in the settings of their device.
 
 ### Backup and moving to a new phone
 
@@ -125,7 +139,7 @@ Personal Data shall be processed and stored for as long as required by the purpo
 
 Therefore:
 
-* Data kept on the User’s devices stays there until the User removes it: by removing a TV in Devices or by uninstalling this Application. Data in the User’s backup with Google is kept and removed under the User’s backup settings and Google’s policies.
+* Data kept on the User’s devices stays there until the User removes it: by removing a TV in TVs or by uninstalling this Application. Data in the User’s backup with Google is kept and removed under the User’s backup settings and Google’s policies.
 * Support emails are kept for as long as needed to answer them and to handle any follow-up, unless the law requires the Owner to keep them longer.
 
 The Owner may be obliged to retain Personal Data for a longer period whenever required to do so for the performance of a legal obligation or upon order of an authority.
@@ -142,7 +156,7 @@ For specific information about the Personal Data used for each purpose, the User
 
 Users may exercise certain rights regarding their Data processed by the Owner.
 
-Because almost all Data is kept only on the User’s own devices, Users can exercise many of these rights themselves: removing a TV in Devices or uninstalling this Application removes the corresponding Data. This Application has no user accounts, so there is no account to delete.
+Because almost all Data is kept only on the User’s own devices, Users can exercise many of these rights themselves: removing a TV in TVs or uninstalling this Application removes the corresponding Data. This Application has no user accounts, so there is no account to delete.
 
 In particular, Users have the right to do the following:
 

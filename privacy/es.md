@@ -1,6 +1,6 @@
 # Política de privacidad de Cingle Remote
 
-Última actualización: 28 de noviembre de 2026
+Última actualización: 30 de diciembre de 2026
 
 Esta Aplicación trata muy pocos Datos Personales y conserva casi todos ellos en los propios dispositivos del Usuario. No muestra publicidad, no utiliza servicios de analítica ni de seguimiento y no envía Datos a servidores gestionados por el Titular.
 
@@ -8,7 +8,8 @@ Esta Aplicación trata muy pocos Datos Personales y conserva casi todos ellos en
 
 ### Datos Personales tratados para las siguientes finalidades
 
-* **Control de televisores:** los nombres, modelos y direcciones de red de los televisores que se encuentran en la red Wi-Fi del Usuario, y las claves necesarias para emparejarse con ellos. Se conservan en el iPhone o iPad del Usuario, y en el Apple Watch del Usuario.
+* **Control de televisores:** los nombres, modelos y direcciones de red de los televisores que se encuentran en la red Wi-Fi del Usuario, y las claves necesarias para emparejarse con ellos. Se conservan en el iPhone, el iPad y el Mac del Usuario, en el Apple Watch del Usuario, en el propio Llavero de iCloud del Usuario cuando está activado, y en las propias copias de seguridad de los dispositivos del Usuario.
+* **Búsqueda por voz:** lo que dice el Usuario mientras utiliza la búsqueda por voz en un iPhone o iPad. Se convierte en texto en el dispositivo. El sonido no se conserva ni se envía a ningún lugar.
 * **Compras:** gestionadas por Apple. Esta Aplicación recibe de Apple información sobre qué Productos ha comprado el Usuario y cuándo se descargó esta Aplicación por primera vez.
 * **Soporte:** los correos electrónicos que los Usuarios deciden enviar al Titular.
 
@@ -34,14 +35,15 @@ Entre los tipos de Datos Personales que trata esta Aplicación se encuentran:
 
 * **Información de los televisores:** el nombre, el modelo, la marca y la dirección IP de cada televisor encontrado en la red local del Usuario o añadido por el Usuario, su dirección MAC cuando el televisor la comunica, y las claves de emparejamiento, los tokens y los certificados intercambiados con el televisor.
 * **Información sobre las compras:** qué Productos ha comprado el Usuario, si hay una suscripción activa y cuándo finaliza, y la fecha en que se descargó esta Aplicación por primera vez, todo ello según lo facilita Apple.
+* **Voz:** el sonido del micrófono mientras la búsqueda por voz está escuchando, y el texto que se obtiene de él.
 * **Ajustes:** las opciones elegidas por el Usuario en esta Aplicación, como la respuesta háptica, el idioma y los botones de aplicaciones que se muestran en el control remoto.
 * **Información de soporte:** el contenido de cualquier correo electrónico que el Usuario envíe al Titular, la dirección de correo electrónico del Usuario y los detalles técnicos que se añaden a dicho correo, tal como se describe más adelante.
 
-Las pulsaciones de teclas y el texto escrito con el teclado de esta Aplicación se envían únicamente al televisor del Usuario. Los textos enviados más recientemente desde un dispositivo también se guardan en ese dispositivo, para poder enviarlos de nuevo, hasta que el Usuario los elimine; no se envían a ningún otro lugar.
+Las pulsaciones de teclas y el texto escrito con el teclado de esta Aplicación se envían únicamente al televisor del Usuario. Los textos enviados más recientemente desde un dispositivo, incluidas las búsquedas hechas con la búsqueda por voz, también se guardan en ese dispositivo, para poder enviarlos de nuevo, hasta que el Usuario los elimine; no se envían a ningún otro lugar.
 
 Los Datos Personales los facilita el Usuario, por ejemplo, al escribir al Titular, o se generan al utilizar esta Aplicación, por ejemplo, cuando esta encuentra un televisor o se empareja con él.
 
-Sin acceso a la red local, que iOS solicita al Usuario que autorice, esta Aplicación no puede encontrar ni controlar televisores.
+Sin acceso a la red local, que iOS y macOS solicitan al Usuario que autorice, esta Aplicación no puede encontrar ni controlar televisores. Sin acceso al micrófono, que iOS solicita al Usuario que autorice, lo único que no funciona es la búsqueda por voz.
 
 Los Usuarios que tengan dudas sobre qué Datos Personales son obligatorios pueden ponerse en contacto con el Titular.
 
@@ -53,13 +55,35 @@ Los Usuarios son responsables de cualquier Dato Personal de terceros obtenido, p
 
 Para encontrar televisores, esta Aplicación busca en la red local del Usuario, una vez que el Usuario lo ha autorizado. A continuación, se comunica directamente con el televisor a través de la red local. Las pulsaciones de teclas y el texto escrito se envían directamente al televisor.
 
-La información sobre los televisores del Usuario se conserva en el iPhone o iPad del Usuario, con las claves de emparejamiento en el Llavero de ese dispositivo. En un iPhone, también se envía al Apple Watch del Usuario, para que este pueda controlar los mismos televisores. No se envía al Titular ni a ninguna otra persona.
+La información sobre los televisores del Usuario se conserva en el iPhone, iPad o Mac del Usuario, con las claves de emparejamiento en el Llavero de ese dispositivo. En un iPhone, también se envía al Apple Watch del Usuario, para que este pueda controlar los mismos televisores. Nunca se envía al Titular. Solo sale de los dispositivos del Usuario a través de su propio Llavero de iCloud y de sus propias copias de seguridad, como se describe a continuación.
+
+### Uso compartido de los televisores entre los dispositivos del Usuario
+
+Si el Llavero de iCloud está activado, la información sobre los televisores del Usuario, incluidas las claves de emparejamiento, también se conserva en él. Los demás iPhone, iPad y Mac del Usuario en los que se haya iniciado sesión con la misma Cuenta de Apple pueden entonces controlar los mismos televisores sin volver a emparejarse.
+
+El Llavero de iCloud lo proporciona Apple conforme a la política de privacidad de Apple y está cifrado de extremo a extremo: ni el Titular ni Apple pueden leer lo que contiene. El Usuario puede desactivarlo en cualquier momento en los ajustes de su dispositivo.
+
+Cuando el Usuario quita un televisor en Dispositivos, este también se quita de los demás dispositivos del Usuario, junto con su clave de emparejamiento, la próxima vez que se abra esta Aplicación en ellos. Se conservan el identificador del televisor quitado y la fecha, para que los demás dispositivos sepan que deben quitarlo.
+
+### Copias de seguridad
+
+Como ocurre con otras aplicaciones, las copias de seguridad que el Usuario hace de su dispositivo, con iCloud o en un Mac o PC, incluyen los ajustes de esta Aplicación y los nombres, modelos y direcciones de red de los televisores del Usuario. Las claves de emparejamiento solo están en ellas como parte del Llavero, que Apple cifra. Estas copias de seguridad pertenecen al Usuario, y el Titular no tiene acceso a ellas.
+
+### Búsqueda por voz
+
+En un iPhone o iPad, el Usuario puede decir en voz alta una búsqueda en lugar de escribirla. Esta Aplicación utiliza el micrófono únicamente mientras la búsqueda por voz está escuchando, y solo después de que el Usuario lo haya autorizado.
+
+Lo que dice el Usuario se convierte en texto en el dispositivo, mediante el reconocimiento de voz integrado en iOS y iPadOS. El sonido no se conserva, y no se envía al Titular, a Apple ni a ninguna otra persona. La primera vez que se utiliza un idioma, es posible que el dispositivo descargue de Apple lo que necesita para reconocer ese idioma.
+
+El texto se escribe en el televisor del Usuario. También se guarda con los textos recientes en el dispositivo, salvo que el Usuario haya desactivado “Recordar el texto escrito” en Ajustes.
+
+El Usuario puede desactivar el acceso al micrófono en cualquier momento en los ajustes de su dispositivo.
 
 ### Compras
 
 Las compras se realizan a través del Apple App Store y las tramita Apple conforme a su propia política de privacidad. El Titular nunca recibe los datos de pago del Usuario.
 
-Esta Aplicación recibe de Apple información sobre qué Productos ha comprado el Usuario y cuándo se descargó esta Aplicación por primera vez, con el fin de desbloquear Premium+ y de calcular el período gratuito de la aplicación para Apple Watch. También registra en el iPhone o iPad la fecha en que se abrió por primera vez.
+Esta Aplicación recibe de Apple información sobre qué Productos ha comprado el Usuario y cuándo se descargó esta Aplicación por primera vez, con el fin de desbloquear Premium+ y de calcular el período gratuito de la aplicación para Apple Watch. También registra en el dispositivo del Usuario la fecha en que se abrió por primera vez.
 
 ### Apple Watch
 
@@ -67,19 +91,19 @@ La aplicación para Apple Watch se comunica con esta Aplicación en el iPhone a 
 
 ### Correos electrónicos de soporte
 
-Cuando el Usuario toca Soporte en Ajustes de esta Aplicación, se abre un nuevo correo electrónico en la aplicación de correo del Usuario. Este ya contiene la versión de esta Aplicación, la versión de iOS o iPadOS, el modelo de iPhone o iPad y la marca y el modelo del televisor en uso. El Usuario puede modificar o eliminar esta información antes de enviarlo, y no se envía nada a menos que el Usuario envíe el correo electrónico.
+Cuando el Usuario toca Soporte en Ajustes de esta Aplicación, se abre un nuevo correo electrónico en la aplicación de correo del Usuario. Este ya contiene la versión de esta Aplicación, la versión de iOS, iPadOS o macOS, el modelo del dispositivo y la marca y el modelo del televisor en uso. El Usuario puede modificar o eliminar esta información antes de enviarlo, y no se envía nada a menos que el Usuario envíe el correo electrónico.
 
 El Titular utiliza los correos electrónicos de soporte únicamente para responderlos.
 
 ### Datos procedentes de Apple
 
-Si el Usuario ha elegido compartir datos de análisis con los desarrolladores de apps en los ajustes de su iPhone o iPad, Apple puede proporcionar al Titular informes de fallos y estadísticas de uso anónimas sobre esta Aplicación. Esto se rige por la política de privacidad de Apple, y los Usuarios pueden desactivarlo en cualquier momento en esos ajustes.
+Si el Usuario ha elegido compartir datos de análisis con los desarrolladores de apps en los ajustes de su iPhone, iPad o Mac, Apple puede proporcionar al Titular informes de fallos y estadísticas de uso anónimas sobre esta Aplicación. Esto se rige por la política de privacidad de Apple, y los Usuarios pueden desactivarlo en cualquier momento en esos ajustes.
 
 ## Modalidad y lugar del tratamiento de los Datos
 
 ### Métodos de tratamiento
 
-La mayor parte de los Datos nunca sale de los dispositivos del Usuario, donde están protegidos por iOS y watchOS. El Titular adopta las medidas de seguridad adecuadas para impedir el acceso, la divulgación, la modificación o la destrucción no autorizados de los Datos que recibe.
+La mayor parte de los Datos nunca sale de los dispositivos del Usuario, donde están protegidos por iOS, iPadOS, macOS y watchOS. El Titular adopta las medidas de seguridad adecuadas para impedir el acceso, la divulgación, la modificación o la destrucción no autorizados de los Datos que recibe.
 
 Los correos electrónicos de soporte solo los leen el Titular y las personas a las que el Titular haya autorizado para responderlos. Se almacenan en el proveedor de correo electrónico del Titular, que actúa como Encargado del tratamiento por cuenta del Titular. La lista actualizada de estas partes puede solicitarse al Titular en cualquier momento.
 
@@ -99,7 +123,7 @@ En cualquier caso, el Titular ayudará gustosamente a aclarar la base jurídica 
 
 ### Lugar
 
-Los Datos conservados en los dispositivos del Usuario permanecen en dichos dispositivos. Los correos electrónicos de soporte se tratan en las sedes operativas del Titular y en cualquier lugar en el que se encuentre el proveedor de correo electrónico del Titular.
+Los Datos conservados en los dispositivos del Usuario permanecen en dichos dispositivos, y en el propio Llavero de iCloud y las propias copias de seguridad del Usuario cuando este los haya activado. Los correos electrónicos de soporte se tratan en las sedes operativas del Titular y en cualquier lugar en el que se encuentre el proveedor de correo electrónico del Titular.
 
 Dependiendo de la ubicación del Usuario, esto puede implicar la transferencia de los Datos del Usuario a un país distinto del suyo. Los Usuarios tienen derecho a conocer la base jurídica de las transferencias de Datos a un país situado fuera de la Unión Europea o a cualquier organización internacional regida por el derecho internacional público o constituida por dos o más países, como la ONU, así como las medidas de seguridad adoptadas por el Titular para proteger sus Datos.
 
@@ -111,7 +135,9 @@ Los Datos Personales se tratarán y conservarán durante el tiempo que exija la 
 
 Por lo tanto:
 
-* Los Datos conservados en los dispositivos del Usuario permanecen en ellos hasta que el Usuario los borra: quitando un televisor en Dispositivos o eliminando esta Aplicación.
+* Los Datos conservados en los dispositivos del Usuario y en el Llavero de iCloud permanecen en ellos hasta que el Usuario los elimine. Al quitar un televisor en Dispositivos, se eliminan su información y su clave de emparejamiento de los dispositivos del Usuario y del Llavero de iCloud. El certificado que esta Aplicación crea para sí misma en cada dispositivo, con el fin de conectarse a televisores con Google TV, no está vinculado a un televisor concreto y permanece en el Llavero de ese dispositivo.
+* Al eliminar esta Aplicación de un iPhone o iPad, se borran de ese dispositivo sus ajustes y su lista de televisores, pero no lo que está en el Llavero ni en el Llavero de iCloud. Para eliminar también las claves de emparejamiento, el Usuario debe quitar los televisores en Dispositivos antes de eliminar esta Aplicación.
+* Las copias de seguridad se conservan durante el tiempo que el Usuario las guarde.
 * Los correos electrónicos de soporte se conservan durante el tiempo necesario para responderlos y para gestionar cualquier seguimiento posterior, salvo que la ley obligue al Titular a conservarlos durante más tiempo.
 
 El Titular podrá estar obligado a conservar los Datos Personales durante un período más prolongado cuando así lo exija el cumplimiento de una obligación legal o por orden de una autoridad.
@@ -128,7 +154,7 @@ Para obtener información específica sobre los Datos Personales utilizados para
 
 Los Usuarios pueden ejercer determinados derechos en relación con sus Datos tratados por el Titular.
 
-Dado que casi todos los Datos se conservan únicamente en los propios dispositivos del Usuario, los Usuarios pueden ejercer muchos de estos derechos por sí mismos: quitar un televisor en Dispositivos o eliminar esta Aplicación borra los Datos correspondientes.
+Dado que casi todos los Datos se conservan únicamente en los propios dispositivos del Usuario, y en su propio Llavero de iCloud y sus propias copias de seguridad, los Usuarios pueden ejercer muchos de estos derechos por sí mismos, tal como se describe en “Período de conservación”.
 
 En particular, los Usuarios tienen derecho a:
 
@@ -191,7 +217,7 @@ Esta política de privacidad está disponible en inglés y en otros idiomas. Las
 * **Usuario:** la persona que utiliza esta Aplicación y a la que se refieren los Datos Personales.
 * **Encargado del tratamiento:** la persona física o jurídica que trata Datos Personales por cuenta del Titular, tal como se describe en esta política de privacidad.
 * **Titular (o Responsable del tratamiento):** la persona física o jurídica indicada al principio de esta política de privacidad, que determina los fines y medios del tratamiento de Datos Personales.
-* **Esta Aplicación (o Cingle Remote):** la aplicación para iPhone, iPad y Apple Watch a través de la cual se presta el Servicio.
+* **Esta Aplicación (o Cingle Remote):** la aplicación para iPhone, iPad, Mac y Apple Watch a través de la cual se presta el Servicio.
 * **Servicio:** el servicio prestado por esta Aplicación tal como se describe en los Términos y condiciones y en esta Aplicación: el control de televisores a través de la red local del Usuario.
 * **Producto:** cualquier función o servicio disponible para su compra en esta Aplicación, como Premium+.
 * **Unión Europea (o UE):** todos los Estados miembros actuales de la Unión Europea y del Espacio Económico Europeo.
